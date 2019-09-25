@@ -1,0 +1,1 @@
+There is no wiki right now. All information can be obtained via readme of repo.
