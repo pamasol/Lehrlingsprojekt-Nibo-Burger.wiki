@@ -1,1 +1,1 @@
-Footer
+Pamasol Willi Maeder AG | Driesbueelstrasse 2 | 8808 Pfaeffikon SZ | Switzerland | www.pamasol.com
