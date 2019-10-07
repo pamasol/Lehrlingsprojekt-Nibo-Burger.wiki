@@ -26,37 +26,43 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 ![03_customize](https://user-images.githubusercontent.com/7021907/66304608-ed78d600-e8fd-11e9-8e43-786487799952.png)
 
-4. Click tab **Commands** and radio button **Toolbar**. Click drop down **Device and Debugger** as shown in screenshot below. Click button **Add Command...**. Look for category **Tools** and click **External Command 1**.
+4. Click tab **Commands** and radio button **Toolbar**
+
+5. Click drop down **Device and Debugger**
+
+6. Click button **Add Command...**. Look for category **Tools** and click **External Command 1** as shown in screenshot below.
 
 ![04_customize](https://user-images.githubusercontent.com/7021907/66304609-ed78d600-e8fd-11e9-9e5d-d44a87e9808e.png)
 
-5. If everything went well, button **USBASP** will be shown in the toolbar.
+7. If everything went well, button **USBASP** will be shown in the toolbar.
 
 ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
 ## Creating a project
 
-1. Open Atmel Studio > Click **File** > **New** > **Project...**. Choose **GCC C++ Executable Project** as shown in image below.
+1. Open Atmel Studio > Click **File** > **New** > **Project...**
+
+2. Choose **GCC C++ Executable Project** as shown in image below.
 
 ![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
 
-2. Search for **atmega16a** and click **OK**.
+3. Search for **atmega16a** and click **OK**
 
 ![06_atmega](https://user-images.githubusercontent.com/7021907/66304611-ed78d600-e8fd-11e9-9b14-ba9ef78f9b6d.png)
 
-3. Click Project > Project Properties... as shown in sceenshot below.
+4. Click Project > Project Properties... as shown in sceenshot below.
 
 ![07_get_application_properties](https://user-images.githubusercontent.com/7021907/66304612-ee116c80-e8fd-11e9-82c8-ea2f90aa31a5.png)
 
-3. Click **Toolchain** > **Directories** and add NIBORoboLib directory at first position as shown below.
+5. Click **Toolchain** > **Directories** and add NIBORoboLib directory at first position as shown below.
 
 ![08_directories](https://user-images.githubusercontent.com/7021907/66304613-ee116c80-e8fd-11e9-961d-fd480fe22f2a.png)
 
-4. Click **Toolchain** > **General** and check following two checkboxes.
+6. Click **Toolchain** > **General** and check following two checkboxes.
 
 ![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
 
-5. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`.
+7 Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`.
 
 ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
 
@@ -77,9 +83,13 @@ ToDo
 
 ![11_Add_Flower](https://user-images.githubusercontent.com/7021907/66304616-eeaa0300-e8fd-11e9-8576-626caffe4b13.png)
 
-2. Click **Toolchain** and in drop-down choose **Atmel AVR 8-bit (CPP language)**. Click Add Flower and add **WinAVR** with path `C:\WinAVR-20100110\bin`. Do this as well for **Atmel AVR 8-bit (C language)**
+2. Click **Toolchain** and in drop-down choose **Atmel AVR 8-bit (CPP language)**
+
+3. Click Add Flower and add **WinAVR** with path `C:\WinAVR-20100110\bin`
 
 ![12_Add_Flower](https://user-images.githubusercontent.com/7021907/66304617-eeaa0300-e8fd-11e9-945c-6b4b8500d993.png)
+
+4. Do step above as well for **Atmel AVR 8-bit (C language)**
 
 ![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
 
