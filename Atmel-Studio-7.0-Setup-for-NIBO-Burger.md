@@ -15,8 +15,9 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
 
-Title: `USBASP`  
-Command: `C:\WinAVR-20100110\bin\avrdude.exe`  
+Title: `USBASP`
+
+Command: `C:\WinAVR-20100110\bin\avrdude.exe`
 
 > Path to avrdude.exe parameter may differs on your operating system.
 
@@ -39,6 +40,8 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
 ## Creating a project
+
+> Following steps can be bypassed if you load a project template as described in the next chapter.
 
 1. Open Atmel Studio > Click **File** > **New** > **Project...**
 
@@ -73,9 +76,16 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 ![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
 
 
-## Adding project template
+## Adding and using a project template
 
 ToDo
+
+![16_project_template_import](https://user-images.githubusercontent.com/7021907/66314519-726eea00-e914-11e9-97ea-0c821e029f30.png)
+
+![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
+
+The template that has to be imported can be [downloaded here](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652529/NIBOBurger_Vorlage.zip)
+
 
 ## Add WinAVR flower
 
