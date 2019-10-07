@@ -64,6 +64,11 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
 
+
+## Adding project template
+
+ToDo
+
 ## Add WinAVR flower
 
 1. Click **Tools** > **Options...** 
