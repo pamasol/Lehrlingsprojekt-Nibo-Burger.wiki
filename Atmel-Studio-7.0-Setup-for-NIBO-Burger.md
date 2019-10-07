@@ -1,4 +1,7 @@
-This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burger on a Windows 10 64 bit operating system. Please make sure to install the software as described [here]( https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger#installing-software) before following this guide.
+This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burger on a Windows 10 64 bit operating system. It is based on a blog entry from [roboter.cc](https://www.roboter.cc/index.php?option=com_kunena&view=topic&catid=19&id=2614&Itemid=20) where user AitanaAlmaguer uploaded the content below as [PDF in German](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652530/ProgrammierungdesNIBOBurgersmitAtmelStudio7.0.pdf) language.
+
+Please make sure to install the software as described [here]( https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger#installing-software) before following this guide.
+
 
 ## USBasp programmer
 
@@ -39,6 +42,7 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
+
 ## Creating a project
 
 > Following steps can be bypassed if you load a project template as described in the next chapter.
@@ -78,13 +82,21 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 ## Adding and using a project template
 
-ToDo
+Instead creating a new project from the ground up, it is also possible to import a template.
+
+1. Download the template as ZIP package from [here](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652529/NIBOBurger_Vorlage.zip).
+
+2. Open Atmel Studio > Click **File** > **Import** > **Project Template...** as shown in the screenshot below.
 
 ![16_project_template_import](https://user-images.githubusercontent.com/7021907/66314519-726eea00-e914-11e9-97ea-0c821e029f30.png)
 
-![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
+3. Select the ZIP file and click **OK**.
 
-The template that has to be imported can be [downloaded here](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652529/NIBOBurger_Vorlage.zip)
+![18_choose_project_template](https://user-images.githubusercontent.com/7021907/66316314-c29b7b80-e917-11e9-95c2-cce67efb0ef0.png)
+
+4. Now you are able to use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
+
+![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
 
 
 ## Add WinAVR flower
