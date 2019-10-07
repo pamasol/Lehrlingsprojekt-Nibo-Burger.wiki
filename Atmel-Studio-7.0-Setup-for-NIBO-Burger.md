@@ -1,13 +1,12 @@
-This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burger on a Windows 10 64 bit operating system. It is based on a blog entry from [roboter.cc](https://www.roboter.cc/index.php?option=com_kunena&view=topic&catid=19&id=2614&Itemid=20) where user AitanaAlmaguer uploaded the content below as [PDF in German](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652530/ProgrammierungdesNIBOBurgersmitAtmelStudio7.0.pdf) language.
+This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burger on a **Windows 10** 64 bit operating system. It is based on a German blog entry from [roboter.cc](https://www.roboter.cc/index.php?option=com_kunena&view=topic&catid=19&id=2614&Itemid=20) where user AitanaAlmaguer uploaded the content from this Wiki page as [PDF in German](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652530/ProgrammierungdesNIBOBurgersmitAtmelStudio7.0.pdf) language.
 
 Please make sure to install the software as described [here]( https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger#installing-software) before following this guide.
-
 
 ## USBasp programmer
 
 [USBasp](https://www.fischl.de/usbasp/) is a USB in-circuit programmer for Atmel AVR controllers. It simply consists of an ATMega88 or an ATMega8 and a couple of passive components. The programmer uses a firmware-only USB driver, no special USB controller is needed.
 
-NIBO Burger comes with an integrated USBasp programmer. It contains mainly of an ATtiny44A. This microcontroller serves as programming interface (bootloader) for the main processor (ATmega16A) as well as charge controller.
+**NIBO Burger** comes with an **integrated USBasp programmer**. It consists mainly of an ATtiny44A. This microcontroller serves as programming interface (bootloader) for the main processor (ATmega16A) as well as charge controller.
 To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup as follows.
 
 1. Open Atmel Studio > Klick **Tools** > **External Tools...**
@@ -18,13 +17,13 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
 
-Title: `USBASP`
+**Title:** `USBASP`
 
-Command: `C:\WinAVR-20100110\bin\avrdude.exe`
+**Command:** `C:\WinAVR-20100110\bin\avrdude.exe`
 
 > Path to avrdude.exe parameter may differs on your operating system.
 
-Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i`
+**Arguments:** `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i`
 
 3. Click **Tools** > **Customize**.
 
@@ -32,7 +31,7 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 4. Click tab **Commands** and radio button **Toolbar**
 
-5. Click drop down **Device and Debugger**
+5. Click drop-down **Device and Debugger**
 
 6. Click button **Add Command...**. Look for category **Tools** and click **External Command 1** as shown in screenshot below.
 
@@ -42,10 +41,9 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
-
 ## Creating a project
 
-> Following steps can be bypassed if you load a project template as described in the next chapter.
+> Following steps can be bypassed if you load a project template as described in the [next chapter](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger#adding-and-using-a-project-template).
 
 1. Open Atmel Studio > Click **File** > **New** > **Project...**
 
@@ -53,23 +51,25 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 
 ![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
 
-3. Search for **atmega16a** and click **OK**
+3. Search for **atmega16a**, choose appropriate microcontroller and click **OK**.
 
 ![06_atmega](https://user-images.githubusercontent.com/7021907/66304611-ed78d600-e8fd-11e9-9b14-ba9ef78f9b6d.png)
 
-4. Click Project > Project Properties... as shown in sceenshot below.
+4. Click **Project** > **Project Properties...** as shown in sceenshot below.
 
 ![07_get_application_properties](https://user-images.githubusercontent.com/7021907/66304612-ee116c80-e8fd-11e9-82c8-ea2f90aa31a5.png)
 
-5. Click **Toolchain** > **Directories** and add NIBORoboLib directory at first position as shown below.
+5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
 
 ![08_directories](https://user-images.githubusercontent.com/7021907/66304613-ee116c80-e8fd-11e9-961d-fd480fe22f2a.png)
+
+> Path may differs on your operating system.
 
 6. Click **Toolchain** > **General** and check following two checkboxes.
 
 ![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
 
-7 Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`.
+7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Make sure checkbox **Relative Path** is **not** checked.
 
 ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
 
@@ -78,7 +78,6 @@ Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(Target
 6. Now you should be able to compile a NIBO Burger program with clicking following button.
 
 ![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
-
 
 ## Adding and using a project template
 
@@ -97,7 +96,6 @@ Instead creating a new project from the ground up, it is also possible to import
 4. Now you are able to use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
 
 ![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
-
 
 ## Add WinAVR flower
 
