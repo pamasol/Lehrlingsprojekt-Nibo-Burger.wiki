@@ -69,7 +69,7 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
 
-7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Make sure checkbox **Relative Path** is **not** checked.
+7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the name of libraries without the **.a** at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
 
