@@ -41,6 +41,7 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
+
 ## Creating a project
 
 > Following steps can be bypassed if you load a project template as described in the [next chapter](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger#adding-and-using-a-project-template).
@@ -69,7 +70,7 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
 
-7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the name of libraries without the **.a** at the end. Make sure checkbox **Relative Path** is **not** checked.
+7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
 
@@ -78,6 +79,7 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 6. Now you should be able to compile a NIBO Burger program with clicking following button.
 
 ![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
+
 
 ## Adding and using a project template
 
@@ -96,6 +98,7 @@ Instead creating a new project from the ground up, it is also possible to import
 4. Now you are able to use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
 
 ![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
+
 
 ## Add WinAVR flower
 
