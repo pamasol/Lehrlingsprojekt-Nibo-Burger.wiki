@@ -45,20 +45,46 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ## Creating a project
 
-![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
+1. Open Atmel Studio > Click **File** > **New** > **Project...**. Choose **GCC C++ Executable Project** as shown in image below.
 
-![06_atmega](https://user-images.githubusercontent.com/7021907/66304611-ed78d600-e8fd-11e9-9b14-ba9ef78f9b6d.png)
+    ![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
 
-![07_get_application_properties](https://user-images.githubusercontent.com/7021907/66304612-ee116c80-e8fd-11e9-82c8-ea2f90aa31a5.png)
+2. Search for **atmega16a** and click **OK**.
 
-![08_directories](https://user-images.githubusercontent.com/7021907/66304613-ee116c80-e8fd-11e9-961d-fd480fe22f2a.png)
+    ![06_atmega](https://user-images.githubusercontent.com/7021907/66304611-ed78d600-e8fd-11e9-9b14-ba9ef78f9b6d.png)
 
-![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
+3. Click Project > Project Properties... as shown in sceenshot below.
 
-![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
+    ![07_get_application_properties](https://user-images.githubusercontent.com/7021907/66304612-ee116c80-e8fd-11e9-82c8-ea2f90aa31a5.png)
 
-![11_Add_Flower](https://user-images.githubusercontent.com/7021907/66304616-eeaa0300-e8fd-11e9-8576-626caffe4b13.png)
+3. Click **Toolchain** > **Directories** and add NIBORoboLib directory at first position as shown below.
 
-![12_Add_Flower](https://user-images.githubusercontent.com/7021907/66304617-eeaa0300-e8fd-11e9-945c-6b4b8500d993.png)
+    ![08_directories](https://user-images.githubusercontent.com/7021907/66304613-ee116c80-e8fd-11e9-961d-fd480fe22f2a.png)
 
-![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
+4. Click **Toolchain** > **General** and check following two checkboxes.
+
+    ![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
+
+5. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`.
+
+    ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
+
+    > Path may differs on your operating system.
+
+6. Now you should be able to compile a NIBO Burger program with clicking following button.
+
+    ![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
+
+## Add WinAVR flower
+
+1. Click **Tools** > **Options...** 
+
+    ![11_Add_Flower](https://user-images.githubusercontent.com/7021907/66304616-eeaa0300-e8fd-11e9-8576-626caffe4b13.png)
+
+2. Click **Toolchain** and in drop-down choose **Atmel AVR 8-bit (CPP language)**. Click Add Flower and add **WinAVR** with path `C:\WinAVR-20100110\bin`. Do this as well for **Atmel AVR 8-bit (C language)**
+
+    ![12_Add_Flower](https://user-images.githubusercontent.com/7021907/66304617-eeaa0300-e8fd-11e9-945c-6b4b8500d993.png)
+
+    ![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
+
+    > Path may differs on your operating system.
