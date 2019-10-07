@@ -15,10 +15,10 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
 
-    Title: `USBASP`  
-    Command: `C:\WinAVR-20100110\bin\avrdude.exe`  
-    > Path to avrdude.exe parameter may differs on your operating system.  
-    Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i`
+Title: `USBASP`  
+Command: `C:\WinAVR-20100110\bin\avrdude.exe`  
+> Path to avrdude.exe parameter may differs on your operating system.  
+Arguments: `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i`
 
 3. Click **Tools** > **Customize**.
 
@@ -58,7 +58,7 @@ To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup 
 
 ![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
 
-    > Path may differs on your operating system.
+> Path may differs on your operating system.
 
 6. Now you should be able to compile a NIBO Burger program with clicking following button.
 
@@ -81,4 +81,4 @@ ToDo
 
 ![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
 
-    > Path may differs on your operating system.
+> Path may differs on your operating system.
