@@ -7,43 +7,43 @@ This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burg
 NIBO Burger comes with an integrated USBasp programmer. It contains mainly of an ATtiny44A. This microcontroller serves as programming interface (bootloader) for the main processor (ATmega16A) as well as charge controller.
 To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup as follows.
 
-1. Open Atmel Studio > Klick Tools > External Tools
+1. Open Atmel Studio > Klick **Tools** > **External Tools...**
 
-![01_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304606-ece03f80-e8fd-11e9-9703-1f5a0dde468f.png)
+    ![01_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304606-ece03f80-e8fd-11e9-9703-1f5a0dde468f.png)
 
 2. Click **Add** button and fill in forms as shown below. Make sure **Use Output window** is checked. Click **OK** button in a second step.
 
-![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
+    ![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
 
-Title: 
-```
-USBASP
-```
+    Title: 
+    ```
+    USBASP
+    ```
 
-Command: 
-```
-C:\WinAVR-20100110\bin\avrdude.exe
-```
-> Path to avrdude.exe parameter may differs on your operating system.
+    Command: 
+    ```
+    C:\WinAVR-20100110\bin\avrdude.exe
+    ```
+    > Path to avrdude.exe parameter may differs on your operating system.
 
-Arguments:
-```
-avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i
-```
+    Arguments:
+    ```
+    avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i
+    ```
 
 3. Click **Tools** > **Customize**.
 
-![03_customize](https://user-images.githubusercontent.com/7021907/66304608-ed78d600-e8fd-11e9-8e43-786487799952.png)
+    ![03_customize](https://user-images.githubusercontent.com/7021907/66304608-ed78d600-e8fd-11e9-8e43-786487799952.png)
 
 4. Click tab **Commands** and radio button **Toolbar**. Click drop down **Device and Debugger** as shown in screenshot below. Click button **Add Command...**. Look for category **Tools** and click **External Command 1**.
 
-![04_customize](https://user-images.githubusercontent.com/7021907/66304609-ed78d600-e8fd-11e9-9e5d-d44a87e9808e.png)
+    ![04_customize](https://user-images.githubusercontent.com/7021907/66304609-ed78d600-e8fd-11e9-9e5d-d44a87e9808e.png)
 
-5. If everything went well, button USBasp will be shown in the toolbar.
+5. If everything went well, button **USBASP** will be shown in the toolbar.
+
+    ![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
 ## Creating a project
-
-![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
 
 ![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
 
