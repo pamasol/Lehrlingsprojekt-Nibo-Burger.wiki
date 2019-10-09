@@ -1,4 +1,4 @@
-If you setup Atmel Studio as described in Atmel Studio 7.0 Setup for NIBO Burger, the NIBO Burger libraries are included via project settings as archive libraries (file ending `.a`).
+If you setup Atmel Studio as described in [Atmel Studio 7.0 Setup for NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger), the NIBO Burger libraries are included via project settings as archive libraries (file ending `.a`).
 
 If you want to include the libraries as `.c` and `.h` files, instead as archive libraries, you can follow this guide.
 
