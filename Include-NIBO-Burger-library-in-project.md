@@ -1,3 +1,14 @@
+If you setup Atmel Studio as described in Atmel Studio 7.0 Setup for NIBO Burger, the NIBO Burger libraries are included via project settings as archive libraries (file ending `.a`).
+
+If you want to include the libraries as `.c` and `.h` files, instead as archive libraries, you can follow this guide.
+
+The integration of c files in the project has advantages like:
+
+* Other users do not have to download the library separately. They can just clone the git repo and they are ready to go.
+* You can easily navigate through the library and check the functions from the library you are using in your code.
+
+Open Atmel Studio 7.0 and perform following steps.
+
 1. File > New > Project... > NIBO Burger_Vorlage1
 
 ![19_create_project_based_on_template](https://user-images.githubusercontent.com/7021907/66502731-2cf21e80-eac6-11e9-96d0-31a0f7e32603.png)
