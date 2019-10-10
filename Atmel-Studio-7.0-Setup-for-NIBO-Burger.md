@@ -98,3 +98,5 @@ Instead creating a new project from the ground up, it is also possible to import
 4. Now you are able to use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
 
 ![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
+
+5. The template does not include the archive libraries (file ending `.a`). Add them via  **Project** > **Project Properties...** > Tab **Toolchain** > In the Explorer click **AVR/GNU Linker** > **Libraries**.
