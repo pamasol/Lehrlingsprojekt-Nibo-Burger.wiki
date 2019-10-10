@@ -18,7 +18,7 @@ Atmel Studio 7 supports setting up and use different compilers through what they
 
 ![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
 
-## Use flower in a project
+## Use flavour in a project
 
 1. Go to the project **Properties**
 
