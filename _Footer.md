@@ -1,4 +1,5 @@
-**Navigation**
+**Navigation:**
+[Wiki Home](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki)
 
 1. [Atmel Studio 7.0 Setup for NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger)
 2. [Setting up WinAVR compiler in Atmel Studio 7.0](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Setting-up-WinAVR-compiler-in-Atmel-Studio-7.0)
