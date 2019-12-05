@@ -8,6 +8,6 @@ This Wiki mainly explains how to setup Atmel Studio 7, which is a free IDE for p
 2. [Setting up WinAVR compiler in Atmel Studio 7.0](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Setting-up-WinAVR-compiler-in-Atmel-Studio-7.0)
 3. [Include NIBO Burger library in project](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Include-NIBO-Burger-library-in-project)
 
-***NIBO Burger extensions and knowledge**
+**NIBO Burger extensions and knowledge**
 
 4. [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display)
