@@ -12,22 +12,22 @@ ToDo: Explain ARDUINO shields and pin allocation.
 | PIN        | NIBO Burger     | Matrix Display   | Description                                                                                          |
 | ---------- | --------------- | ---------------- | ---------------------------------------------------------------------------------------------------- |
 | **1**      | **red labeled** | **blue labeled** |                                                                                                      |
-| D0 / RXD   | RXD.2           | TTXD             | UART communication. RX on Burger is TX on display.                                                   |
-| D1 / TXD   | TXD.2           | TRXD             | UART communication. TX on Burger is RX on display.                                                   |
-| D2 / INT   | LED2.2          | -                |                                                                                                      |
-| D3 / PWM   | LED3.2          | -                |                                                                                                      |
+| D0/RXD     | RXD.2           | TTXD             | UART communication. RX on Burger is TX on display.                                                   |
+| D1/TXD     | TXD.2           | TRXD             | UART communication. TX on Burger is RX on display.                                                   |
+| D2/INT     | LED2.2          | -                |                                                                                                      |
+| D3/PWM     | LED3.2          | -                |                                                                                                      |
 | D4         | LED1.2          | -                |                                                                                                      |
 | **2**      | **red labeled** | **blue labeled** |                                                                                                      |
-| D10 / SS   | LED4.2          | PROG             | SPI communication. SS: Slave Select (often active low, output from master)                           |
-| D11 / MOSI | MOSI.2          | MOSI             | SPI communication. MOSI: Master Output Slave Input, or Master Out Slave In (data output from master) |
-| D12 / MISO | MISO.2          | MISO             | SPI communication. MISO: Master Input Slave Output, or Master In Slave Out (data output from slave)  |
-| D13 / SCK  | SCK.2           | SCK              | SPI communication. SCLK: Serial Clock (output from master)                                           |
+| D10/SS     | LED4.2          | PROG             | SPI communication. SS: Slave Select (often active low, output from master)                           |
+| D11/MOSI   | MOSI.2          | MOSI             | SPI communication. MOSI: Master Output Slave Input, or Master Out Slave In (data output from master) |
+| D12/MISO   | MISO.2          | MISO             | SPI communication. MISO: Master Input Slave Output, or Master In Slave Out (data output from slave)  |
+| D13/SCK    | SCK.2           | SCK              | SPI communication. SCLK: Serial Clock (output from master)                                           |
 | GND        | GND.2           | GND              | Ground connection                                                                                    |
 | SDA        | SDA             | -                | I²C bus serial data. Not populated on display (only Burger is I²C bus cabable).                      |
 | SCL        | SCL             | -                | I²C bus serial clock. Not populated on display (only Burger is I²C bus cabable).                     |
 | **3**      | **red labeled** | **blue labeled** |                                                                                                      |
-| SCL / A5   | SCL.2           | -                |                                                                                                      |
-| SCL / A4   | SDA.2           | -                |                                                                                                      |
+| SCL/A5     | SCL.2           | -                |                                                                                                      |
+| SCL/A4     | SDA.2           | -                |                                                                                                      |
 | A0         | KEY.2           | -                |                                                                                                      |
 | VIN        | VCC2            | -                |                                                                                                      |
 | GND        | GND.2           | GND              | Ground connection                                                                                    |
