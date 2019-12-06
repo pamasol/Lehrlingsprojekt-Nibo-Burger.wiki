@@ -18,6 +18,8 @@ The following picture represents on the left side an electrical schematic extrac
 
 ![arduino_shields_interface](https://user-images.githubusercontent.com/7021907/70073268-d3572d80-15f8-11ea-90ce-cd77397350ca.png)
 
+The following table shows the pins of the NIBO Burger and the matrix display in detail with a short description.
+
 | PIN        | Burger          | Display          | Description                                                                                               |
 | ---------- | --------------- | ---------------- | --------------------------------------------------------------------------------------------------------- |
 | **1**      | **red**         | **blue**         |                                                                                                           |
@@ -46,9 +48,6 @@ The following picture represents on the left side an electrical schematic extrac
 | RESET      | RESET.2         | RESET            | Reset connection                                                                                          |
 | IOREF      | VCC.2           | -                | IO reference                                                                                              |
 
-Arduino signals:
-D0+D1 (UART), D2-D4, D10-D13 (SPI),
-A0, GND, VCC, RESET, SDA + SCL (I²C)
 
 ## Communication between burger and display
 
