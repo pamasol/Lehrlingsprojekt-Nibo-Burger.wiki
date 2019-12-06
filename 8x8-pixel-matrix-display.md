@@ -1,11 +1,20 @@
 
-The upper board of NIBO Burger is equipped with a slot for ARDUINO Shields and [nicai-systems](http://www.nicai-systems.com/) provides an 8x8 pixel LED matrix display for that slot. This page describes how the display works and how it can be accessed.
+The upper board of NIBO Burger is equipped with a slot for ARDUINO shields and [nicai-systems](http://www.nicai-systems.com/) provides an 8x8 pixel LED matrix display for that slot. This page describes how the display works and how it can be accessed.
 
 ![nicai-maroon-shield-001 xxl3](https://user-images.githubusercontent.com/7021907/70255124-8c973e00-1786-11ea-8288-07de6fbf1ac0.jpg)
 
-## ARDUINO Shields
+## ARDUINO shields
 
-ToDo: Explain ARDUINO shields and pin allocation.
+Arduino shields are boards that can be plugged on top of the Arduino PCB or in our case on the upper board of NIBO Burger for extending its capabilities. Every Arduino shield must have the same form-factor as the standard Arduino. NIBO Burger provides following signals:
+
+* D0+D1 (UART)
+* D2-D4
+* D10-D13 (SPI)
+* A0
+* GND, VCC, RESET
+* SDA + SCL (I²C)
+
+The following picture represents on the left side an electrical schematic extract of [NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652510/nibo_burger_schematic_1_09.pdf) and on the right side the same interface from the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652520/maroon_shield_1_03_schematic.pdf). One can see that the pins of the burger and the display fit together. Although the burger has more pins assigned, the common pins match each other.
 
 ![arduino_shields_interface](https://user-images.githubusercontent.com/7021907/70073268-d3572d80-15f8-11ea-90ce-cd77397350ca.png)
 
@@ -35,7 +44,7 @@ ToDo: Explain ARDUINO shields and pin allocation.
 | 5V         | VCC2            | VCC              | 5VDC connection                                                                                           |
 | 3.3V       | V3.3            | -                |                                                                                                           |
 | RESET      | RESET.2         | RESET            | Reset connection                                                                                          |
-| IOREF      | VCC.2           | -                |                                                                                                           |
+| IOREF      | VCC.2           | -                | IO reference                                                                                              |
 
 Arduino signals:
 D0+D1 (UART), D2-D4, D10-D13 (SPI),
