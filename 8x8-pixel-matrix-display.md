@@ -7,12 +7,12 @@ The upper board of NIBO Burger is equipped with a slot for ARDUINO shields and [
 
 Arduino shields are boards that can be plugged on top of the Arduino PCB or in our case on the upper board of NIBO Burger for extending its capabilities. Every Arduino shield must have the same form-factor as the standard Arduino. NIBO Burger provides following signals:
 
-* D0+D1 (UART)
+* D0+D1 ([UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter))
 * D2-D4
-* D10-D13 (SPI)
+* D10-D13 ([SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface))
 * A0
 * GND, VCC, RESET
-* SDA + SCL (I²C)
+* SDA + SCL ([I²C](https://en.wikipedia.org/wiki/I%C2%B2C))
 
 The following picture represents on the left side an electrical schematic extract of [NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652510/nibo_burger_schematic_1_09.pdf) and on the right side the same interface from the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652520/maroon_shield_1_03_schematic.pdf). One can see that the pins of the burger and the display fit together. Although the burger has more pins assigned, the common pins match each other.
 
@@ -45,8 +45,8 @@ The following table shows the pins of the NIBO Burger and the matrix display in 
 | GND        | GND.2           | GND              | Ground connection                                                                                         |
 | 5V         | VCC2            | VCC              | 5VDC connection                                                                                           |
 | 3.3V       | V3.3            | -                |                                                                                                           |
-| RESET      | RESET.2         | RESET            | Reset connection                                                                                          |
-| IOREF      | VCC.2           | -                | IO reference                                                                                              |
+| RESET      | RESET.2         | RESET            | Reset connection that does a soft reset on the shield.                                                    |
+| IOREF      | VCC.2           | -                | This pin on the Arduino board provides the voltage reference with which the microcontroller operates. A properly configured shield can read the IOREF pin voltage and select the appropriate power source or enable voltage translators on the outputs for working with the 5V or 3.3V.|
 
 
 ## Communication between burger and display
