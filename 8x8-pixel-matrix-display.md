@@ -2,6 +2,7 @@
 The upper board of NIBO Burger is equipped with a slot for ARDUINO shields and [nicai-systems](http://www.nicai-systems.com/) provides an 8x8 pixel LED matrix display for that slot. This page describes how the display works and how it can be accessed.
 
 ![nicai-maroon-shield-001 xxl3](https://user-images.githubusercontent.com/7021907/70255124-8c973e00-1786-11ea-8288-07de6fbf1ac0.jpg)
+*Image [source](https://www.brack.ch/nicai-systems-bausatz-shield-led-matrix-379832)*
 
 ## ARDUINO shields
 
@@ -51,16 +52,34 @@ The following table shows the pins of the NIBO Burger and the matrix display in 
 
 ## Communication between burger and display
 
-ToDo: Explain UART communication
+Today a printer is connected to a PC mostly via USB cable, but can you remember when thick cables with clunky connectors were used? Those printers probably were using UART to communicate with the PC.
 
-![UART](https://user-images.githubusercontent.com/7021907/70255476-26f78180-1787-11ea-93b3-485143d5c99c.png)
+UART stands for Universal Asynchronous Receiver/Transmitter. It’s not a communication protocol like SPI and I2C, but a physical circuit in a microcontroller, or a stand-alone IC. A UART’s main purpose is to transmit (TX) and receive (RX) serial data.
 
-https://www.edn.com/electronics-blogs/embedded-basics/4440395/USART-vs-UART--Know-the-difference
+One of the best things about UART is that it only uses two wires to transmit data between devices.
+
+UARTs transmit data asynchronously, which means there is no clock signal between the two devices that communicate. Therefore, both devices must work with the same Baud rate (frequency) and data package size.
+
+Each packet contains 1 start bit, 5 to 9 data bits (depending on the UART), an optional parity bit, and 1 or 2 stop bits. The following example shows a data word with 7 data bits:
+
+![UART](https://user-images.githubusercontent.com/7021907/70255476-26f78180-1787-11ea-93b3-485143d5c99c.png)  
+*Image [source](https://www.edn.com/electronics-blogs/embedded-basics/4440395/USART-vs-UART--Know-the-difference)*
+
+**Start bit**  
+The UART data transmission line is normally held at a high voltage level when it’s not transmitting data. To start the transfer of data, the transmitting UART pulls the transmission line from high to low for one clock cycle. When the receiving UART detects the high to low voltage transition, it begins reading the bits in the data frame at the frequency of the baud rate.
+
+**Data frame (bits 0 up to 7)**  
+The data frame contains the actual data being transferred. It can be 5 bits up to 8 bits long if a parity bit is used. If no parity bit is used, the data frame can be 9 bits long. In most cases, the data is sent with the least significant bit first.
+
+**Parity**  
+Parity describes the evenness or oddness of a number. The parity bit is a way for the receiving UART to tell if any data has changed during transmission. Bits can be changed by electromagnetic radiation, mismatched baud rates, or long distance data transfers. After the receiving UART reads the data frame, it counts the number of bits with a value of 1 and checks if the total is an even or odd number. If the parity bit is a 0 (even parity), the 1 bits in the data frame should total to an even number. If the parity bit is a 1 (odd parity), the 1 bits in the data frame should total to an odd number. When the parity bit matches the data, the UART knows that the transmission was free of errors. But if the parity bit is a 0, and the total is odd; or the parity bit is a 1, and the total is even, the UART knows that bits in the data frame have changed.
+
+**Stop bits**    
+To signal the end of the data packet, the sending UART drives the data transmission line from a low voltage to a high voltage for at least two bit durations.
 
 ## LED matrix procedure
 
 ToDo: Explain LED matrix multipexing
 
 ![LEDMatrix](https://user-images.githubusercontent.com/7021907/70255475-26f78180-1787-11ea-9a09-ff16d1fd6f7f.png)
-
-https://appelsiini.net/2011/how-does-led-matrix-work/
+*Image [source](https://appelsiini.net/2011/how-does-led-matrix-work/)*
