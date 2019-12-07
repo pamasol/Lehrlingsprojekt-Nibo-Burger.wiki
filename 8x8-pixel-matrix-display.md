@@ -43,10 +43,10 @@ The following table shows the pins of the NIBO Burger and the matrix display in 
 | VIN        | VCC2            | -                |                                                                                                           |
 | GND        | GND.2           | GND              | Ground connection                                                                                         |
 | GND        | GND.2           | GND              | Ground connection                                                                                         |
-| 5V         | VCC2            | VCC              | 5VDC connection                                                                                           |
-| 3.3V       | V3.3            | -                |                                                                                                           |
+| 5V         | VCC2            | VCC              | 5VDC source                                                                                               |
+| 3.3V       | V3.3            | -                | 3.3VDC source                                                                                             |
 | RESET      | RESET.2         | RESET            | Reset connection that does a soft reset on the shield.                                                    |
-| IOREF      | VCC.2           | -                | This pin on the Arduino board provides the voltage reference with which the microcontroller operates. A properly configured shield can read the IOREF pin voltage and select the appropriate power source or enable voltage translators on the outputs for working with the 5V or 3.3V.|
+| IOREF      | VCC.2           | -                | This pin provides the voltage reference with which the microcontroller operates. A properly configured shield can read the IOREF pin voltage and select the appropriate power source or enable voltage translators on the outputs for working with the 5V or 3.3V.|
 
 
 ## Communication between burger and display
