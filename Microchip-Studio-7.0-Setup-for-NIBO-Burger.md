@@ -1,17 +1,18 @@
-This is a step-by-step guide to setup Atmel Studio 7.0 for programming NIBO Burger on a **Windows 10** 64 bit operating system. It is based on a German blog entry from [roboter.cc](https://www.roboter.cc/index.php?option=com_kunena&view=topic&catid=19&id=2614&Itemid=20) where user AitanaAlmaguer uploaded the content from this Wiki page as [PDF in German](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652530/ProgrammierungdesNIBOBurgersmitAtmelStudio7.0.pdf) language.
+This is a step-by-step guide to setup Microchip Studio 7.0 (former name Atmel Studio 7.0) for programming NIBO Burger on a **Windows 11** 64 bit operating system. It is based on a German blog entry from [roboter.cc](https://www.roboter.cc/index.php?option=com_kunena&view=topic&catid=19&id=2614&Itemid=20) where user AitanaAlmaguer uploaded the content from this wiki page as [PDF in German](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652530/ProgrammierungdesNIBOBurgersmitAtmelStudio7.0.pdf) language.
 
-Please make sure to install the software as described [here]( https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger#installing-software) before following this guide.
+Please make sure to install the software as described [here](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger#installing-software) before following this guide.
 
 ## USBasp programmer
 
 [USBasp](https://www.fischl.de/usbasp/) is a USB in-circuit programmer for Atmel AVR controllers. It simply consists of an ATMega88 or an ATMega8 and a couple of passive components. The programmer uses a firmware-only USB driver, no special USB controller is needed.
 
 **NIBO Burger** comes with an **integrated USBasp programmer**. It consists mainly of an ATtiny44A. This microcontroller serves as programming interface (bootloader) for the main processor (ATmega16A) as well as charge controller.
-To program the NIBO Burger in Atmel Studio, the USBasp programmer must be setup as follows.
 
-1. Open Atmel Studio > Klick **Tools** > **External Tools...**
+To program the NIBO Burger in Microchip Studio, the USBasp programmer must be setup as follows.
 
-![01_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304606-ece03f80-e8fd-11e9-9703-1f5a0dde468f.png)
+1. Open Microchip Studio > Klick **Tools** > **External Tools...**
+
+![01_tools_external_tools](./src//images/Screenshots_MicrochipStudio7.x/01_tools_external_tools.png)
 
 2. Click **Add** button and fill in forms as shown below. Make sure **Use Output window** is checked. Click **OK** button in a second step.
 
