@@ -12,11 +12,11 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 1. Open Microchip Studio > Klick **Tools** > **External Tools...**
 
-![01_tools_external_tools](./src//images/Screenshots_MicrochipStudio7.x/01_tools_external_tools.png)
+![01_tools_external_tools](./src/images/Screenshots_MicrochipStudio7.x/01_tools_external_tools.png)
 
 2. Click **Add** button and fill in forms as shown below. Make sure **Use Output window** is checked. Click **OK** button in a second step.
 
-![02_tools_external_tools](https://user-images.githubusercontent.com/7021907/66304607-ed78d600-e8fd-11e9-8409-3836b5b95306.png)
+![02_tools_external_tools](./src/images/Screenshots_MicrochipStudio7.x/02_tools_external_tools.png)
 
 **Title:** `USBASP`
 
@@ -28,7 +28,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 3. Click **Tools** > **Customize**.
 
-![03_customize](https://user-images.githubusercontent.com/7021907/66304608-ed78d600-e8fd-11e9-8e43-786487799952.png)
+![03_customize](./src/images/Screenshots_MicrochipStudio7.x/03_customize.png)
 
 4. Click tab **Commands** and radio button **Toolbar**
 
@@ -36,50 +36,68 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 6. Click button **Add Command...**. Look for category **Tools** and click **External Command 1** as shown in screenshot below.
 
-![04_customize](https://user-images.githubusercontent.com/7021907/66304609-ed78d600-e8fd-11e9-9e5d-d44a87e9808e.png)
+![04_customize](./src/images/Screenshots_MicrochipStudio7.x/04_customize.png)
 
 7. If everything went well, button **USBASP** will be shown in the toolbar.
 
-![14_button_toolbar](https://user-images.githubusercontent.com/7021907/66306564-3e8ac900-e902-11e9-9f91-c9b6a85b4c11.png)
+![14_button_toolbar](./src/images/Screenshots_MicrochipStudio7.x/14_button_toolbar.png)
 
 
 ## Creating a project
 
 > Following steps can be bypassed if you load a project template as described in the [next chapter](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger#adding-and-using-a-project-template).
 
-1. Open Atmel Studio > Click **File** > **New** > **Project...**
+1. Open Microchip Studio > Click **File** > **New** > **Project...**
 
-2. Choose **GCC C++ Executable Project** as shown in image below.
+2. Choose **GCC C++ Executable Project** as shown in image below and click **OK**.
 
-![05_new_project](https://user-images.githubusercontent.com/7021907/66304610-ed78d600-e8fd-11e9-930e-2eb99865ce3f.png)
+![05_new_project](./src/images/Screenshots_MicrochipStudio7.x/05_new_project.png)
 
 3. Search for **atmega16a**, choose appropriate microcontroller and click **OK**.
 
-![06_atmega](https://user-images.githubusercontent.com/7021907/66304611-ed78d600-e8fd-11e9-9b14-ba9ef78f9b6d.png)
+![06_atmega](./src/images/Screenshots_MicrochipStudio7.x/06_atmega.png)
 
 4. Click **Project** > **Project Properties...** as shown in sceenshot below.
 
-![07_get_application_properties](https://user-images.githubusercontent.com/7021907/66304612-ee116c80-e8fd-11e9-82c8-ea2f90aa31a5.png)
+![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
-5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
+5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C and C++ directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
 
-![08_directories](https://user-images.githubusercontent.com/7021907/66304613-ee116c80-e8fd-11e9-961d-fd480fe22f2a.png)
+![08_directories](./src/images/Screenshots_MicrochipStudio7.x/08_directories.png)
 
 > Path may differs on your operating system.
 
-6. Click **Toolchain** > **General** and check following two checkboxes.
+6. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
 
-![09_general](https://user-images.githubusercontent.com/7021907/66304614-ee116c80-e8fd-11e9-8052-0bf56151bbfb.png)
+![09_general](./src/images/Screenshots_MicrochipStudio7.x/09_general.png)
 
 7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
-![10_libraries](https://user-images.githubusercontent.com/7021907/66304615-ee116c80-e8fd-11e9-856e-56b0212b2ab6.png)
-
 > Path may differs on your operating system.
+
+![10_libraries](./src/images/Screenshots_MicrochipStudio7.x/10_libraries.png)
+
+Libraries (-WI, -I)
+```bash
+libmthread
+libniboburger_base
+libniboburger_bgx1
+libniboburger_class
+libniboburger_pid
+libniboburger_rc5
+libniboburger_surface
+libniboburger_usart
+libniboburger_utils
+```
+
+Library search path (-WI, -L)
+```bash
+C:\Program Files\NiboRoboLib\lib\niboburger-m16-15
+```
 
 6. Now you should be able to compile a NIBO Burger program with clicking following button.
 
-![15_button_compile](https://user-images.githubusercontent.com/7021907/66307426-b9ed7a00-e904-11e9-8d3a-c5e2bc89415b.png)
+![15_button_compile](./src/images/Screenshots_MicrochipStudio7.x/15_button_compile.png)
 
 
 ## Adding and using a project template
