@@ -1,13 +1,13 @@
-If you setup Atmel Studio as described in [Atmel Studio 7.0 Setup for NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Atmel-Studio-7.0-Setup-for-NIBO-Burger), the NIBO Burger libraries are included via project settings as archive libraries (file ending `.a`).
+If you setup Atmel Studio as described in [Microchip Studio 7.0 Setup for NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Microchip-Studio-7.0-Setup-for-NIBO-Burger), the NIBO Burger libraries are included via project settings as archive libraries (file ending `.a`).
 
 If you want to include the libraries as `.c` and `.h` files, instead as archive libraries, you can follow this guide.
 
-The integration of c files in the project has advantages like:
+The integration of c files in the project has **advantages** like:
 
-* Other users do not have to download the library separately. They can just clone the git repo and they are ready to go.
+* **Other users do not have to download the library separately. They can just clone the git repo and they are ready to go.**
 * You can easily navigate through the library and check the functions from the library you are using in your code.
 
-Open Atmel Studio 7.0 and perform following steps.
+Open Microchip Studio (former name Atmel Studio 7.0) and perform following steps.
 
 1. Click **File** > **New** > **Project...** > Choose **NIBO Burger_Vorlage1** as shown in screenshot below.
 
