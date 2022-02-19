@@ -15,9 +15,9 @@ Arduino shields are boards that can be plugged on top of the Arduino PCB or in o
 * GND, VCC, RESET
 * SDA + SCL ([I²C](https://en.wikipedia.org/wiki/I%C2%B2C))
 
-The following picture represents on the left side an electrical schematic extract of [NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652510/nibo_burger_schematic_1_09.pdf) and on the right side the same interface from the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652520/maroon_shield_1_03_schematic.pdf). One can see that the pins of the burger and the display fit together. Although the burger has more pins assigned, the common pins match each other.
+The following picture represents on the left side an electrical schematic extract of [NIBO Burger](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652510/nibo_burger_schematic_1_09.pdf) and on the right side the same interface from the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/files/3652520/maroon_shield_1_03_schematic.pdf). One can see the pins of the burger and the display fit together. Although the burger has more pins assigned, the common pins match each other.
 
-![arduino_shields_interface](https://user-images.githubusercontent.com/7021907/70073268-d3572d80-15f8-11ea-90ce-cd77397350ca.png)
+![arduino_shields_interface](./src/images/maroon_shield/arduino_shields_interface.png)
 
 The following table shows the pins of the NIBO Burger and the matrix display in detail with a short description.
 
@@ -65,6 +65,8 @@ Each packet contains 1 start bit, 5 to 9 data bits (depending on the UART), an o
 ![UART](https://user-images.githubusercontent.com/7021907/70255476-26f78180-1787-11ea-93b3-485143d5c99c.png)  
 *Image [source](https://www.edn.com/electronics-blogs/embedded-basics/4440395/USART-vs-UART--Know-the-difference)*
 
+A German video, which is helpful regarding the following content, can be found [here](https://youtu.be/t-K1jHKactw).
+
 **Start bit**  
 The UART data transmission line is normally held at a high voltage level when it’s not transmitting data. To start the transfer of data, the transmitting UART pulls the transmission line from high to low for one clock cycle. When the receiving UART detects the high to low voltage transition, it begins reading the bits in the data frame at the frequency of the baud rate.
 
@@ -74,12 +76,22 @@ The data frame contains the actual data being transferred. It can be 5 bits up t
 **Parity**  
 Parity describes the evenness or oddness of a number. The parity bit is a way for the receiving UART to tell if any data has changed during transmission. Bits can be changed by electromagnetic radiation, mismatched baud rates, or long distance data transfers. After the receiving UART reads the data frame, it counts the number of bits with a value of 1 and checks if the total is an even or odd number. If the parity bit is a 0 (even parity), the 1 bits in the data frame should total to an even number. If the parity bit is a 1 (odd parity), the 1 bits in the data frame should total to an odd number. When the parity bit matches the data, the UART knows that the transmission was free of errors. But if the parity bit is a 0, and the total is odd; or the parity bit is a 1, and the total is even, the UART knows that bits in the data frame have changed.
 
-**Stop bits**    
+**Stop bits**
 To signal the end of the data packet, the sending UART drives the data transmission line from a low voltage to a high voltage for at least two bit durations.
 
 ## LED matrix procedure
 
-ToDo: Explain LED matrix multipexing
+NIBO Burger LED Matrix comes with 8 x 8 LEDs. If one wants to control each LED individually, 8 x 8 = 64 outputs on the controller are needed. However, in the current case only 2 x 8 = 16 outputs are used for controlling 64 LEDs as the schematic below proves. This approach is called **matrix multiplexing**.
 
-![LEDMatrix](https://user-images.githubusercontent.com/7021907/70255475-26f78180-1787-11ea-9a09-ff16d1fd6f7f.png)
-*Image [source](https://appelsiini.net/2011/how-does-led-matrix-work/)*
+![arduino_shields_led_matrix](./src/images/maroon_shield/arduino_shields_led_matrix.png)
+
+For simplicity purpose we will take a 4x4 LED matrix for explaining matrix multiplexing. Please see image below. Rows are marked from A to D, columns are from 1 to 4. Now we can address each LED by row and column. Top left led would be (A,1). Bottom down led would be (D,4).
+
+![LEDMatrix](./src/images/maroon_shield/arduino_shields_interface_4x4-1.png)  
+*Image [source](https://docs.broadcom.com/doc/AV02-3697EN)*
+
+By multiplexing, only one row of the LED matrix is activated at any one time. During the period in which a given row is energized, the desired LEDs are lit by energizing the appropriate columns. Sometimes this process is known as scanning.
+
+![LEDMatrix](./src/images/maroon_shield/arduino_shields_interface_4x4-1_switching.png)
+
+When switching from row to row fast (for example 60 Hz or more) the human eye cannot register the row change. For the observer it looks as if the desired LED's are permanently on.
