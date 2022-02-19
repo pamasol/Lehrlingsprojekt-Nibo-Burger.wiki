@@ -1,4 +1,4 @@
-Atmel Studio 7 supports setting up and use different compilers through what they call "Flavours".
+Microchip Studio (former name Atmel Studio 7) supports setting up and use different compilers through what they call "Flavours".
 
 ## Add flavour in Atmels Studio Settings
 
@@ -10,13 +10,13 @@ Atmel Studio 7 supports setting up and use different compilers through what they
 
 3. Click **Add Flower** and add **WinAVR** with path `C:\WinAVR-20100110\bin`
 
-![12_Add_Flower](https://user-images.githubusercontent.com/7021907/66304617-eeaa0300-e8fd-11e9-945c-6b4b8500d993.png)
+![12_Add_Flower](./src/images/Screenshots_AtmelStudio7.x/12_Add_Flower.png)
 
 > Path may differs on your operating system.
 
 4. Do step above as well for **Atmel AVR 8-bit (C language)**
 
-![13_Add_Flower](https://user-images.githubusercontent.com/7021907/66304618-eeaa0300-e8fd-11e9-9a1b-d0e7cdedbc78.png)
+![13_Add_Flower](./src/images/Screenshots_AtmelStudio7.x/13_Add_Flower.png)
 
 ## Use flavour in a project
 
