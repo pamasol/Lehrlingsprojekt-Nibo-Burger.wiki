@@ -85,12 +85,12 @@ NIBO Burger LED Matrix comes with 8 x 8 LEDs. If one wants to control each LED i
 
 ![arduino_shields_led_matrix](./src/images/maroon_shield/arduino_shields_led_matrix.png)
 
-For simplicity purpose we will take a 4x4 LED matrix for explaining matrix multiplexing. Please see image below. Rows are marked from A to D, columns are from 1 to 4. Now we can address each LED by row and column. Top left led would be (A,1). Bottom down led would be (D,4).
+For simplicity purpose we will take a 4 x 4 LED matrix for explaining matrix multiplexing. Please see image below. Rows are marked from A to D, columns are from 1 to 4. Now we can address each LED by row and column. Top left led would be (A,1). Bottom down led would be (D,4).
 
 ![LEDMatrix](./src/images/maroon_shield/arduino_shields_interface_4x4-1.png)  
 *Image [source](https://docs.broadcom.com/doc/AV02-3697EN)*
 
-By multiplexing, only one row of the LED matrix is activated at any one time. During the period in which a given row is energized, the desired LEDs are lit by energizing the appropriate columns. Sometimes this process is known as scanning.
+By multiplexing, **only one row of the LED matrix is activated at any one time**. During the period in which a given row is energized, the desired LEDs are lit by energizing the appropriate columns. Sometimes this process is known as scanning.
 
 ![LEDMatrix](./src/images/maroon_shield/arduino_shields_interface_4x4-1_switching.png)
 
