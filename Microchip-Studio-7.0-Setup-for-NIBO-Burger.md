@@ -61,17 +61,22 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
-5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
+
+5. Click **Toolchain** > **Symbols** `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below.
+
+![7_symbols](./src/images/Screenshots_MicrochipStudio7.x/07_symbols.png)
+
+6. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
 
 ![08_directories](./src/images/Screenshots_MicrochipStudio7.x/08_directories.png)
 
 > Path may differs on your operating system.
 
-6. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
+7. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
 
 ![09_general](./src/images/Screenshots_MicrochipStudio7.x/09_general.png)
 
-7. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
+8. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 > Path may differs on your operating system.
 
@@ -95,7 +100,7 @@ Library search path (-WI, -L)
 C:\Program Files\NiboRoboLib\lib\niboburger-m16-15
 ```
 
-6. Now you should be able to compile a NIBO Burger program with clicking following button.
+9. Now you should be able to compile a NIBO Burger program with clicking following button.
 
 ![15_button_compile](./src/images/Screenshots_MicrochipStudio7.x/15_button_compile.png)
 
