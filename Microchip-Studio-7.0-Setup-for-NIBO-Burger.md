@@ -61,25 +61,25 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
-5. Click **Toolchain** > **Symbols** and add `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below. This represents the name of the robot and the clock frequency.
+5. Click **Toolchain** > **AVR/GNU C Compiler** > **Symbols** and add `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below. This represents the name of the robot and the clock frequency.
 
 ![7_symbols](./src/images/Screenshots_MicrochipStudio7.x/07_symbols.png)
 
-6. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
+6. Click **Toolchain** > **AVR/GNU C Compiler** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
 
 ![08_directories](./src/images/Screenshots_MicrochipStudio7.x/08_directories.png)
 
 > Path may differs on your operating system.
 
-7. Click **Toolchain** > **Optimization** and check if level is `-O1` as shown below.
+7. Click **Toolchain** > **AVR/GNU C Compiler** > **Optimization** and check if level is `Optimize (-O1)` as shown below.
 
 ![08_optimization](./src/images/Screenshots_MicrochipStudio7.x/08_optimization.png)
 
-8. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
+8. Click **Toolchain** > **AVR/GNU Linker General** > **General** and check following two checkboxes are checked.
 
 ![09_general](./src/images/Screenshots_MicrochipStudio7.x/09_general.png)
 
-9. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
+9. Click **Toolchain** > **AVR/GNU Linker General** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 > Path may differs on your operating system.
 
