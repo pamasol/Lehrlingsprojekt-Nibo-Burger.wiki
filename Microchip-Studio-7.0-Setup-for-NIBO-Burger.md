@@ -75,11 +75,11 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![08_optimization](./src/images/Screenshots_MicrochipStudio7.x/08_optimization.png)
 
-8. Click **Toolchain** > **AVR/GNU Linker General** > **General** and check following two checkboxes are checked.
+8. Click **Toolchain** > **AVR/GNU Linker** > **General** and check following two checkboxes are checked.
 
 ![09_general](./src/images/Screenshots_MicrochipStudio7.x/09_general.png)
 
-9. Click **Toolchain** > **AVR/GNU Linker General** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
+9. Click **Toolchain** > **AVR/GNU Linker** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 > Path may differs on your operating system.
 
