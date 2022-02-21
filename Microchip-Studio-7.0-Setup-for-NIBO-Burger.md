@@ -49,7 +49,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 1. Open Microchip Studio > Click **File** > **New** > **Project...**
 
-2. Choose **GCC C++ Executable Project** as shown in image below and click **OK**.
+2. Choose **GCC C Executable Project** as shown in image below and click **OK**.
 
 ![05_new_project](./src/images/Screenshots_MicrochipStudio7.x/05_new_project.png)
 
