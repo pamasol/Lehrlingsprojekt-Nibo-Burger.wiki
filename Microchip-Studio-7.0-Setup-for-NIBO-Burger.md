@@ -61,7 +61,6 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
-
 5. Click **Toolchain** > **Symbols** and add `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below. This represents the name of the robot and the clock frequency.
 
 ![7_symbols](./src/images/Screenshots_MicrochipStudio7.x/07_symbols.png)
@@ -72,11 +71,15 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 > Path may differs on your operating system.
 
-7. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
+7. Click **Toolchain** > **Optimization** and check if level is `-O1` as shown below.
+
+![08_optimization](./src/images/Screenshots_MicrochipStudio7.x/08_optimization.png)
+
+8. Click **Toolchain** > **General** and check following two checkboxes in **AVR/GNU Linker General..
 
 ![09_general](./src/images/Screenshots_MicrochipStudio7.x/09_general.png)
 
-8. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
+9. Click **Toolchain** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
 > Path may differs on your operating system.
 
@@ -100,7 +103,7 @@ Library search path (-WI, -L)
 C:\Program Files\NiboRoboLib\lib\niboburger-m16-15
 ```
 
-9. Now you should be able to compile a NIBO Burger program with clicking following button.
+10. Now you should be able to compile a NIBO Burger program with clicking following button.
 
 ![15_button_compile](./src/images/Screenshots_MicrochipStudio7.x/15_button_compile.png)
 
