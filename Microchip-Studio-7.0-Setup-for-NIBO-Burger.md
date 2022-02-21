@@ -61,7 +61,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
-5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C and C++ directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
+5. Click **Toolchain** > **Directories** and add NIBORoboLib (`C:\Program Files\NiboRoboLib\src\`) to C directory at first position as shown below. Make sure checkbox **Relative Path** is **not** checked.
 
 ![08_directories](./src/images/Screenshots_MicrochipStudio7.x/08_directories.png)
 
