@@ -62,7 +62,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
 
-5. Click **Toolchain** > **Symbols** `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below.
+5. Click **Toolchain** > **Symbols** and add `_NIBOBURGER_` and `F_CPU=15000000UL` as shown below. This represents the name of the robot and the clock frequency.
 
 ![7_symbols](./src/images/Screenshots_MicrochipStudio7.x/07_symbols.png)
 
