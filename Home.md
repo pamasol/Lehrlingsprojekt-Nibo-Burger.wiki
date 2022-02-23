@@ -11,4 +11,4 @@ This Wiki mainly explains how to setup **Microchip Studio 7.0** (former name Atm
 **NIBO Burger extensions and knowledge**
 
 4. [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display)
-5. [Programming maroon Shield](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Programming-maroon-Shield)
+5. [Programming Maroon Shield](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Programming-maroon-Shield)

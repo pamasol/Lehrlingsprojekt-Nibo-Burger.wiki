@@ -1,4 +1,4 @@
-This chapter describs how to communicate from the view of NIBO burger with the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display) Maroon Shield via UART.
+This chapter describes how to communicate from the view of NIBO burger with the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display) Maroon Shield via UART.
 
 Remember, [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) does stand for **U**niversal **A**synchronous **R**eceiver-**T**ransmitter. Asynchronous means there is no clock like in [I²C](https://en.wikipedia.org/wiki/I%C2%B2C), which is in contrast to UART, a synchronous signal transmission.
 
@@ -9,7 +9,7 @@ With UART, packages consisting of the following bits are sent:
 
 The package as a whole is synchronized with the start bit but the individual bits are sent asynchronously.
 
-Because there is **no clock in UART, a [baud rate](https://en.wikipedia.org/wiki/Baud) needs to be specified** on the sender (NIBO Burger robot) and reciver (Maroon Shield). This allows the recipient to assign the bits to the appropriate position.
+Because there is **no clock in UART, a [baud rate](https://en.wikipedia.org/wiki/Baud) needs to be specified** on the sender (NIBO Burger robot) and receiver (Maroon Shield). This allows the recipient to assign the bits to the appropriate position.
 
 Maroon Shield is configured as follows:
 
@@ -52,7 +52,7 @@ The 64 pixels can all be controlled individually. Following example shows a ches
 usart_write("\33l\33Gaa55aa55aa55aa55 ")
 ```
 
-The protocoll can be found [here](http://www.nibo-roboter.de/wiki/Maroon_Shield/Protokoll) in German language or following as English copy.
+The protocoll can be found on [nibo-roboter.de/wiki/Maroon_Shield](http://www.nibo-roboter.de/wiki/Maroon_Shield/Protokoll) in German language or following as English copy. **Work with the protocoll to activate special functions!**
 
 ## Protocoll
 
@@ -100,6 +100,12 @@ The Maroon Shield shows UNICODE and thus also ASCII texts on the 8x8 LED pixel d
 <*> [ESC]D{xxx}[SPACE] - set matrix dimm transition time (ms)
 <*> [ESC]T{n}{xxx}[SPACE] - matrix dimm transition value and time
 < > [ESC]X{xxx}[SPACE] - hexadecimal to decimal conversion
+```
+
+Following example clears the display of your NIBO Burger Maroon Shield:
+
+```c
+usart_write("\33c");
 ```
 
 ## Immediate commands

@@ -5,3 +5,4 @@
 2. [Setting up WinAVR compiler in Atmel Studio 7.0](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Setting-up-WinAVR-compiler-in-Atmel-Studio-7.0)
 3. [Include NIBO Burger library in project](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Include-NIBO-Burger-library-in-project)
 4. [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display)
+5. [Programming Maroon Shield](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/Programming-maroon-Shield)
