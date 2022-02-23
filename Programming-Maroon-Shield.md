@@ -1,6 +1,6 @@
 This chapter describes how to communicate from the view of NIBO Burger with the [8x8 pixel matrix display](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display) Maroon Shield via UART.
 
-Remember, [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) does stand for **U**niversal **A**synchronous **R**eceiver-**T**ransmitter. Asynchronous does mean there is no clock like in [I²C](https://en.wikipedia.org/wiki/I%C2%B2C) or [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface). I²C and SPI are both – in contrast to UART – synchronous organized.
+Remember, [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) does stand for **U**niversal **A**synchronous **R**eceiver-**T**ransmitter. **Asynchronous does mean there is no clock like in [I²C](https://en.wikipedia.org/wiki/I%C2%B2C) or [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)**. I²C and SPI are both – in contrast to UART – synchronous organized.
 
 With UART, packages consisting of the following bits are sent:
 
