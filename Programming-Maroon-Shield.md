@@ -47,7 +47,7 @@ void loop() {
 }
 ```
 
-The 64 pixels can all be controlled individually. Following example shows a chess board. Every second led lights up.
+The 64 pixel can all be controlled individually. Following example shows a chess board. Every second LED lights up.
 
 ```c
 // display chess pattern without scrolling
@@ -58,7 +58,7 @@ The protocol can be found on [nibo-roboter.de/wiki/Maroon_Shield](http://www.nib
 
 ## Protocol
 
-The Maroon Shield shows UNICODE and thus also ASCII texts on the 8x8 LED pixel display. To activate special functions one can send the escape sequences listed below to the display.
+The Maroon Shield shows UNICODE and thus also [ASCII](https://en.wikipedia.org/wiki/ASCII) texts on the 8x8 LED pixel display. To activate special functions one can send the escape sequences listed below to the display.
 
 ```text
 [ESC] ASCII escape character (hexadecimal: 0x1b / decimal: 27)
