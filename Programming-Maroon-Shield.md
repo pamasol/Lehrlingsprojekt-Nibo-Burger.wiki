@@ -54,6 +54,15 @@ The 64 pixel can all be controlled individually. Following example shows a chess
 usart_write("\33l\33Gaa55aa55aa55aa55 ")
 ```
 
+The example below shows a swiss cross. Every column is represented by a hex number, starting from 00 (all 8 LEDs off) to ff (all 8 LEDs on).
+
+```c
+// display chess pattern without scrolling
+usart_write("\33l\33Gffe7e78181e7e7ff ")
+```
+
+![maroon_shield_swiss_cross](./src/images/maroon_shield/maroon_shield_swiss_cross.png)
+
 The protocol can be found on [nibo-roboter.de/wiki/Maroon_Shield](http://www.nibo-roboter.de/wiki/Maroon_Shield/Protokoll) in German language or following as English copy. **Work with the protocol to activate special functions!**
 
 ## Protocol
