@@ -57,7 +57,7 @@ usart_write("\33l\33Gaa55aa55aa55aa55 ")
 The example below shows a swiss cross. Every column is represented by a hex number, starting from 00 (all 8 LEDs off) to ff (all 8 LEDs on).
 
 ```c
-// display chess pattern without scrolling
+// display swiss cross
 usart_write("\33l\33Gffe7e78181e7e7ff ")
 ```
 
