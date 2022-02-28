@@ -14,6 +14,8 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![01_tools_external_tools](./src/images/Screenshots_MicrochipStudio7.x/01_tools_external_tools.png)
 
+> If **External Tools...** not available, click **Tools** > **Select Profile** and check if **Advanced** is selected. 
+
 2. Click **Add** button and fill in forms as shown below. Make sure **Use Output window** is checked. Click **OK** button in a second step.
 
 ![02_tools_external_tools](./src/images/Screenshots_MicrochipStudio7.x/02_tools_external_tools.png)
