@@ -15,4 +15,4 @@ This Wiki mainly explains how to setup **Microchip Studio 7.0** (former name Atm
 
 **Excercise and master tasks help**
 
-6. [E) Rabbit warren thoughts](https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/8x8-pixel-matrix-display)
+6. [E) Rabbit warren thoughts](<https://github.com/pamasol/Lehrlingsprojekt-Nibo-Burger/wiki/E)-Rabbit-warren-thoughts>)
