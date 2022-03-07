@@ -52,11 +52,11 @@ If the line is above the red sensor, it's the other way around.
 
 ## Conclusion
 
-With help of the green light on the red and blue phototransistor a deviation from the ideal line can be recognized early.
+With help of the green light on the red and blue phototransistor a deviation from the ideal line can be recognized early. Furthermore 5 states could be created (not just 3) as follows:
 
 ```c
-#define FLOOR_VALUE 40              // Light-gray floor: 40, Medium-gray floor: 30
-volatile int8_t state;              // Value between -2 and +2
+#define FLOOR_VALUE 40                          // Light-gray floor: 40, Medium-gray floor: 30
+volatile int8_t state;                          // Value between -2 and +2
 
 // Weak-linking function
 void analog_irq_hook() {
