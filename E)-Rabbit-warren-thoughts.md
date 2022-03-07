@@ -3,7 +3,7 @@ Detecting and motor controlling can be realized in a variety of ways. The first 
 This could work, but the suggestion of NICAI Systems (manufacturer of NIBO Burger) is different. It works with the green LED, but with all 3 phototransistors.
 
 ![nibo-burger-front-view](./src/images/nibo_burger/nibo-burger-front-view.jpg)
-*The picture shows the NIBO Burger front with three surface sensors. In running direction, green is on the right and blue is on the left.*
+*The picture shows the NIBO Burger front with three surface sensors. In running direction, red is on the right and blue is on the left. Green is centered.*
 
 The phototransistors on the left and right need to be configured as follows, if they should detect light of green LED as well.
 
