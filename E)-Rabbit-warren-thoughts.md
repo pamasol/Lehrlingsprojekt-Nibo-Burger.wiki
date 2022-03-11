@@ -1,4 +1,4 @@
-Detecting and motor controlling can be realized in a variety of ways. The first thought of most people is probably using the 3 surface sensors red (right), green (center) and blue (left). When green sensor is on the line, run both motors with same speed. When red (right) sensor is on the line, turn left motor faster and vice versa. One would have 3 states (right, center, left) for controlling the motors.
+Line detecting and motor controlling can be realized in a variety of ways. The first thought of most people is probably using the 3 surface sensors red (right), green (center) and blue (left). When green sensor is on the line, run both motors with same speed. When red (right) sensor is on the line, turn left motor faster and vice versa. One would have 3 states (right, center, left) for controlling the motors.
 
 This could work, but the suggestion of NICAI Systems (manufacturer of NIBO Burger) is different. It works with the green LED, but with all 3 phototransistors.
 
