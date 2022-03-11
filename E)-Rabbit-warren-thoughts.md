@@ -5,7 +5,7 @@ This could work, but the suggestion of NICAI Systems (manufacturer of NIBO Burge
 ![nibo-burger-front-view](./src/images/nibo_burger/nibo-burger-front-view.jpg)
 *The picture shows the NIBO Burger front with three surface sensors. In running direction, red is on the right and blue is on the left. Green is centered.*
 
-The phototransistors on the left and right need to be configured as follows, if they should detect light of green LED as well.
+The phototransistors on the left and right need to be configured as follows, if they should detect light of the green LED as well.
 
 ```c
 void setup() {
