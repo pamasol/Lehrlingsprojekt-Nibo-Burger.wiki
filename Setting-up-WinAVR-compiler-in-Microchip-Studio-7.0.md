@@ -8,7 +8,7 @@ Microchip Studio (former name Atmel Studio 7) supports setting up and use differ
 
 2. Click **Toolchain** and in drop-down choose **Atmel AVR 8-bit (CPP language)**
 
-3. Click **Add Flower** and add **WinAVR** with path `C:\WinAVR-20100110\bin`
+3. Click **Add Flower** and add `WinAVR` with path `C:\WinAVR-20100110\bin`
 
 ![12_Add_Flower](./src/images/Screenshots_AtmelStudio7.x/12_Add_Flower.png)
 
