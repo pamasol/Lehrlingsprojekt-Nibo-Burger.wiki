@@ -24,7 +24,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 **Command:** `C:\WinAVR-20100110\bin\avrdude.exe`
 
-> Path to avrdude.exe parameter may differs on your operating system.
+> Path to avrdude.exe parameter may differ on your operating system.
 
 **Arguments:** `avrdude -c usbasp -p atmega16 -U flash:w:$(ProjectDir)Debug\$(TargetName).hex:i`
 
@@ -59,7 +59,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![06_atmega](./src/images/Screenshots_MicrochipStudio7.x/06_atmega.png)
 
-4. Click **Project** > **Project Properties...** as shown in sceenshot below.
+4. Click **Project** > **Project Properties...** as shown in screenshot below.
 
 ![07_get_application_properties](./src/images/Screenshots_MicrochipStudio7.x/07_get_application_properties.png)
 
@@ -71,7 +71,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 ![08_directories](./src/images/Screenshots_MicrochipStudio7.x/08_directories.png)
 
-> Path may differs on your operating system.
+> Path may differ on your operating system.
 
 7. Click **Toolchain** > **AVR/GNU C Compiler** > **Optimization** and check if level is `Optimize (-O1)` as shown below.
 
@@ -83,7 +83,7 @@ To program the NIBO Burger in Microchip Studio, the USBasp programmer must be se
 
 9. Click **Toolchain** > **AVR/GNU Linker** > **Libraries** and add all libraries (file ending `.a`) that are in folder `C:\Program Files\NiboRoboLib\lib\niboburger-m16-15`. Just fill in the **name** of libraries **without** the `.a` at the end. Make sure checkbox **Relative Path** is **not** checked.
 
-> Path may differs on your operating system.
+> Path may differ on your operating system.
 
 ![10_libraries](./src/images/Screenshots_MicrochipStudio7.x/10_libraries.png)
 
@@ -124,7 +124,7 @@ Instead creating a new project from the ground up, it is also possible to import
 
 ![18_choose_project_template](https://user-images.githubusercontent.com/7021907/66316314-c29b7b80-e917-11e9-95c2-cce67efb0ef0.png)
 
-4. Now you are able to use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
+4. Now you can use the project template. When creating a new project just choose `NIBO Burger_Vorlage` as shown below.
 
 ![17_start_project_with_project_template](https://user-images.githubusercontent.com/7021907/66314949-24a6b180-e915-11e9-91db-c61ddff22d4a.png)
 

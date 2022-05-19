@@ -12,7 +12,7 @@ Microchip Studio (former name Atmel Studio 7) supports setting up and use differ
 
 ![12_Add_Flower](./src/images/Screenshots_AtmelStudio7.x/12_Add_Flower.png)
 
-> Path may differs on your operating system.
+> Path may differ on your operating system.
 
 4. Do step above as well for **Atmel AVR 8-bit (C language)**
 

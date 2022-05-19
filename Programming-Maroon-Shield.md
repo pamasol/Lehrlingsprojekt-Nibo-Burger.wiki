@@ -54,7 +54,7 @@ The 64 pixel can all be controlled individually. Following example shows a chess
 usart_write("\33l\33Gaa55aa55aa55aa55 ")
 ```
 
-The example below shows a swiss cross. Every column is represented by a hex number, starting from 00 (all 8 LEDs off) to ff (all 8 LEDs on).
+The example below shows a Swiss cross. Every column is represented by a hex number, starting from 00 (all 8 LEDs off) to ff (all 8 LEDs on).
 
 ```c
 // display swiss cross

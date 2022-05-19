@@ -13,7 +13,7 @@ Open Microchip Studio (former name Atmel Studio 7.0) and perform following steps
 
 ![19_create_project_based_on_template](https://user-images.githubusercontent.com/7021907/66502731-2cf21e80-eac6-11e9-96d0-31a0f7e32603.png)
 
-2. Add folder **niboruger** with `.c`, `.cpp` and `.h` files to the project as shown in screenshot below. NIBO Burger library can be downloaded from [here](https://sourceforge.net/projects/nibo/).  Click the small icon in the solution exporer that shows all files. **Right click** on folder niboburger and **Include In Project**.
+2. Add folder **niboruger** with `.c`, `.cpp` and `.h` files to the project as shown in screenshot below. NIBO Burger library can be downloaded from [here](https://sourceforge.net/projects/nibo/).  Click the small icon in the solution explorer that shows all files. **Right click** on folder niboburger and **Include In Project**.
 
 ![20_Add_folder_to_project](https://user-images.githubusercontent.com/7021907/66502732-2cf21e80-eac6-11e9-95e4-27ee7b8e43b5.png)
 

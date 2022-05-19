@@ -35,8 +35,8 @@ The following table shows the pins of the NIBO Burger and the matrix display in 
 | D12/MISO   | MISO.2          | MISO             | SPI communication<br>*MISO: Master Input Slave Output, or Master In Slave Out (data output from slave)*   |
 | D13/SCK    | SCK.2           | SCK              | SPI communication<br>*SCLK: Serial Clock (output from master)*                                            |
 | GND        | GND.2           | GND              | Ground connection                                                                                         |
-| SDA        | SDA             | -                | I²C bus serial data<br>*Not populated on display (only Burger is I²C bus cabable)*                        |
-| SCL        | SCL             | -                | I²C bus serial clock<br>*Not populated on display (only Burger is I²C bus cabable)*                       |
+| SDA        | SDA             | -                | I²C bus serial data<br>*Not populated on display (only Burger is I²C bus capable)*                        |
+| SCL        | SCL             | -                | I²C bus serial clock<br>*Not populated on display (only Burger is I²C bus capable)*                       |
 | **3**      | **red**         | **blue**         |                                                                                                           |
 | SCL/A5     | SCL.2           | -                |                                                                                                           |
 | SCL/A4     | SDA.2           | -                |                                                                                                           |
@@ -74,9 +74,9 @@ The UART data transmission line is normally held at a high voltage level when it
 The data frame contains the actual data being transferred. It can be 5 bits up to 8 bits long if a parity bit is used. If no parity bit is used, the data frame can be 9 bits long. In most cases, the data is sent with the least significant bit first.
 
 **Parity**  
-Parity describes the evenness or oddness of a number. The parity bit is a way for the receiving UART to tell if any data has changed during transmission. Bits can be changed by electromagnetic radiation, mismatched baud rates, or long distance data transfers. After the receiving UART reads the data frame, it counts the number of bits with a value of 1 and checks if the total is an even or odd number. If the parity bit is a 0 (even parity), the 1 bits in the data frame should total to an even number. If the parity bit is a 1 (odd parity), the 1 bits in the data frame should total to an odd number. When the parity bit matches the data, the UART knows that the transmission was free of errors. But if the parity bit is a 0, and the total is odd; or the parity bit is a 1, and the total is even, the UART knows that bits in the data frame have changed.
+Parity describes the evenness or oddness of a number. The parity bit is a way for the receiving UART to tell if any data has changed during transmission. Bits can be changed by electromagnetic radiation, mismatched baud rates, or long-distance data transfers. After the receiving UART reads the data frame, it counts the number of bits with a value of 1 and checks if the total is an even or odd number. If the parity bit is a 0 (even parity), the 1 bits in the data frame should total to an even number. If the parity bit is a 1 (odd parity), the 1 bits in the data frame should total to an odd number. When the parity bit matches the data, the UART knows that the transmission was free of errors. But if the parity bit is a 0, and the total is odd; or the parity bit is a 1, and the total is even, the UART knows that bits in the data frame have changed.
 
-**Stop bits**
+**Stop bits**  
 To signal the end of the data packet, the sending UART drives the data transmission line from a low voltage to a high voltage for at least two bit durations.
 
 ## LED matrix procedure
@@ -94,4 +94,4 @@ By multiplexing, **only one row of the LED matrix is activated at any one time**
 
 ![LEDMatrix](./src/images/maroon_shield/arduino_shields_interface_4x4-1_switching.png)
 
-When switching from row to row fast (for example 60 Hz or more) the human eye cannot register the row change. For the observer it looks as if the desired LED's are permanently on.
+When switching from row to row fast (for example 60 Hz or more) the human eye cannot register the row change. For the observer it looks as if the desired LEDs are permanently on.
